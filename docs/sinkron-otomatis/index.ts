@@ -115,7 +115,8 @@ export async function bacaPaketResmi() {
 
     paket.push({
       departure_id: t.departure_id,
-      slug: t.slug,
+      // Slug web resmi bisa sama untuk beberapa departure; buat unik per departure.
+      slug: `${t.slug}-${t.departure_id}`,
       nama_paket: judulTitle || t.slug,
       tipe: (() => {
         for (let i = 1; i < baris.length; i++) {
