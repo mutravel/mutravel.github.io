@@ -66,6 +66,13 @@
         --band-input-border: #b9d2c0;
         --band-input-ink: #12261c;
         --band-placeholder: #7b9184;
+        --nav-bg: linear-gradient(90deg, #dff2e4 0%, #cde9d5 52%, #dff2e4 100%);
+        --nav-ink: #0c2b1e;
+        --nav-hover: rgba(10, 107, 67, .14);
+        --nav-border: #a9d3b8;
+        --nav-toggle-bg: rgba(255, 255, 255, .72);
+        --nav-toggle-ink: #084c30;
+        --nav-shadow: 0 6px 20px rgba(7, 51, 37, .10);
       }
       /* Mode gelap: konsep sekarang */
       html[data-theme="dark"] {
@@ -106,6 +113,13 @@
         --band-input-border: rgba(255, 255, 255, .35);
         --band-input-ink: #ffffff;
         --band-placeholder: rgba(255, 255, 255, .55);
+        --nav-bg: linear-gradient(90deg, #173b2a 0%, #1d4a34 52%, #173b2a 100%);
+        --nav-ink: #e9f2ec;
+        --nav-hover: rgba(255, 255, 255, .13);
+        --nav-border: #2f6b4c;
+        --nav-toggle-bg: rgba(255, 255, 255, .10);
+        --nav-toggle-ink: #e9f2ec;
+        --nav-shadow: 0 6px 20px rgba(0, 0, 0, .35);
       }
       @media (prefers-reduced-motion: no-preference) {
         body, .hero, .quicknav, .mitra-band, .paket, .km-card, .testi-card,
@@ -199,8 +213,9 @@
       /* ---------- Nav strip ---------- */
       .quicknav {
         position: sticky; top: 0; z-index: 20;
-        background: var(--surface);
-        border-bottom: 1px solid var(--line);
+        background: var(--nav-bg);
+        border-bottom: 1px solid var(--nav-border);
+        box-shadow: var(--nav-shadow);
       }
       .quicknav .wrap { display: flex; flex-wrap: wrap; gap: 4px; padding-top: 6px; padding-bottom: 6px; }
       .quicknav a {
@@ -209,11 +224,11 @@
         min-height: 40px;
         display: inline-flex; align-items: center;
         border-radius: 999px;
-        color: var(--ink);
+        color: var(--nav-ink);
         text-decoration: none;
         font-weight: 600; font-size: .92rem;
       }
-      .quicknav a:hover { background: var(--surface-2); }
+      .quicknav a:hover { background: var(--nav-hover); }
       .theme-toggle {
         margin-left: auto;
         display: inline-flex; align-items: center; gap: 8px;
@@ -221,12 +236,12 @@
         padding: 8px 16px;
         border-radius: 999px;
         border: 1.5px solid var(--brand);
-        background: var(--surface-2);
-        color: var(--brand-deep);
+        background: var(--nav-toggle-bg);
+        color: var(--nav-toggle-ink);
         font-family: inherit; font-weight: 700; font-size: .92rem;
         cursor: pointer;
       }
-      html[data-theme="dark"] .theme-toggle { color: var(--ink); }
+      .theme-toggle:hover { background: var(--nav-hover); }
       .theme-toggle svg { width: 18px; height: 18px; flex: 0 0 auto; }
       .theme-toggle .ikon-matahari, .theme-toggle .label-terang { display: none; }
       html[data-theme="dark"] .theme-toggle .ikon-matahari { display: block; }
