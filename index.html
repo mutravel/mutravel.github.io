@@ -43,18 +43,18 @@
         --danger-soft: #fbe3de;
         --shadow: 0 10px 30px rgba(7, 51, 37, .10);
         --radius: 18px;
-        --hero-bg: #eaf4ee;
-        --hero-ink: #0c2b1e;
-        --hero-soft: #33584a;
-        --hero-note: #486155;
-        --hero-accent: #0a6b43;
-        --hero-chip-border: rgba(10, 107, 67, .38);
-        --hero-chip-bg: rgba(255, 255, 255, .78);
-        --hero-photo-opacity: .22;
-        --hero-overlay: linear-gradient(180deg, rgba(255,255,255,.80) 0%, rgba(234,246,238,.97) 88%);
-        --ghost-bg: rgba(255, 255, 255, .88);
-        --ghost-border: rgba(10, 107, 67, .55);
-        --ghost-ink: #084c30;
+        --hero-bg: linear-gradient(135deg, #0d8a54 0%, #066b40 48%, #043d27 100%);
+        --hero-ink: #ffffff;
+        --hero-soft: #e8f5ee;
+        --hero-note: #cfe8d8;
+        --hero-accent: #ffe9a8;
+        --hero-chip-border: rgba(255, 255, 255, .55);
+        --hero-chip-bg: rgba(255, 255, 255, .14);
+        --hero-photo-opacity: .38;
+        --hero-overlay: linear-gradient(160deg, rgba(6, 122, 74, .45) 0%, rgba(4, 94, 56, .62) 45%, rgba(2, 52, 32, .92) 100%);
+        --ghost-bg: rgba(255, 255, 255, .14);
+        --ghost-border: rgba(255, 255, 255, .65);
+        --ghost-ink: #ffffff;
         --band-bg: linear-gradient(160deg, #ffffff 0%, #e2f0e6 100%);
         --band-ink: #173528;
         --band-soft: #486155;
@@ -83,15 +83,15 @@
         --gold-ink: #ffe9a8;
         --danger-soft: #40201b;
         --shadow: 0 10px 30px rgba(0, 0, 0, .45);
-        --hero-bg: #0d2b1f;
+        --hero-bg: linear-gradient(135deg, #0f6b45 0%, #084c30 52%, #032b1b 100%);
         --hero-ink: #ffffff;
         --hero-soft: #e6efe9;
         --hero-note: #cfe0d5;
         --hero-accent: #ffe9a8;
         --hero-chip-border: rgba(255, 255, 255, .45);
         --hero-chip-bg: rgba(255, 255, 255, .09);
-        --hero-photo-opacity: .45;
-        --hero-overlay: linear-gradient(180deg, rgba(4,32,22,.35) 0%, rgba(4,32,22,.88) 88%);
+        --hero-photo-opacity: .5;
+        --hero-overlay: linear-gradient(160deg, rgba(8, 110, 68, .42) 0%, rgba(4, 77, 47, .60) 48%, rgba(2, 42, 26, .94) 100%);
         --ghost-bg: rgba(255, 255, 255, .12);
         --ghost-border: rgba(255, 255, 255, .5);
         --ghost-ink: #ffffff;
@@ -191,6 +191,7 @@
         font-family: inherit;
       }
       .btn-wa { background: #22a35a; color: #fff; }
+      .hero .btn-wa { border: 1px solid rgba(255, 255, 255, .55); box-shadow: 0 8px 22px rgba(0, 0, 0, .28); }
       .btn-ghost { background: var(--ghost-bg); color: var(--ghost-ink); border: 1px solid var(--ghost-border); }
       .btn-brand { background: var(--brand); color: var(--brand-ink); }
       .btn-outline { background: transparent; color: var(--brand); border: 1.5px solid var(--brand); }
